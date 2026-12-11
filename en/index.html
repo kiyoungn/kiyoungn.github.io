@@ -47,16 +47,15 @@
   .timeline-role { font-size: 12px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; font-weight: 500; }
   .timeline-desc { font-size: 14px; color: var(--gray); line-height: 1.7; }
 
-  .venture-box { background: linear-gradient(135deg, rgba(201,168,76,0.08) 0%, rgba(201,168,76,0.03) 100%); border: 1px solid rgba(201,168,76,0.25); padding: 52px; margin: 0 0 60px; position: relative; overflow: hidden; }
-  .venture-badge { display: inline-block; background: var(--gold); color: var(--navy); font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 5px 14px; margin-bottom: 24px; }
-  .venture-title { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 20px; }
-  .venture-desc { font-size: 15px; color: rgba(245,240,232,0.75); line-height: 1.8; max-width: 640px; margin-bottom: 36px; }
-  .venture-stats { display: flex; gap: 48px; flex-wrap: wrap; }
-  .venture-link { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: var(--gold-light); text-decoration: none; border-bottom: 1px solid rgba(201,168,76,0.4); }
+  .venture-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .venture-card { background: linear-gradient(135deg, rgba(201,168,76,0.08) 0%, rgba(201,168,76,0.02) 100%); border: 1px solid rgba(201,168,76,0.2); padding: 36px 32px; display: flex; flex-direction: column; transition: border-color 0.3s; }
+  .venture-card:hover { border-color: rgba(201,168,76,0.5); }
+  .venture-badge { align-self: flex-start; background: var(--gold); color: var(--navy); font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 4px 12px; margin-bottom: 20px; }
+  .venture-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700; color: var(--white); line-height: 1.25; margin-bottom: 6px; }
+  .venture-sub { font-size: 12px; color: var(--gold-light); letter-spacing: 1px; margin-bottom: 16px; }
+  .venture-desc { font-size: 14px; color: rgba(245,240,232,0.72); line-height: 1.75; margin-bottom: 24px; flex: 1; }
+  .venture-link { align-self: flex-start; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: var(--gold-light); text-decoration: none; border-bottom: 1px solid rgba(201,168,76,0.4); }
   .venture-link:hover { color: var(--gold); }
-  .stat { display: flex; flex-direction: column; gap: 4px; }
-  .stat-num { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 700; color: var(--gold); line-height: 1; }
-  .stat-label { font-size: 11px; color: var(--gray); letter-spacing: 1px; text-transform: uppercase; }
 
   .vision-block { text-align: center; padding: 100px 60px; position: relative; }
   .vision-block::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%); pointer-events: none; }
@@ -83,7 +82,7 @@
   @media (max-width: 768px) {
     .hero, section { padding: 60px 28px; }
     .timeline-item { grid-template-columns: 80px 1px 1fr; gap: 0 16px; }
-    .venture-box { padding: 32px; }
+    .venture-grid { grid-template-columns: 1fr; }
     .contact-bar { flex-direction: column; gap: 24px; text-align: center; }
   }
 </style>
@@ -122,7 +121,7 @@
       <div class="timeline-content">
         <div class="timeline-company">Othep Networks Inc.</div>
         <div class="timeline-role">CEO · Vancouver, Canada · Digital AI Global Business</div>
-        <div class="timeline-desc">Founded Othep Networks Inc. in Canada and leads AI-driven global digital ventures. Building a Korea–North America digital business bridge.</div>
+        <div class="timeline-desc">Founded Othep Networks Inc. in Canada and leads AI-driven global digital ventures, including MatchingGo, FortuneAIGo, and AUBE EDIT. Building a Korea–North America digital business bridge.</div>
       </div>
     </div>
 
@@ -174,6 +173,39 @@
         <div class="timeline-role">Broadcast Division · Strategic Planning · Content Sales</div>
         <div class="timeline-desc">Started his career at Samsung Entertainment Group. Managed content acquisition and sales and strategic planning — laying the foundation for 30 years in digital media and content business.</div>
       </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="section-label">Current Ventures · Othep Networks</div>
+  <div class="venture-grid">
+
+    <div class="venture-card">
+      <div class="venture-badge">Brand × Creator</div>
+      <div class="venture-title">MatchingGo</div>
+      <div class="venture-sub">Short-form creator matching</div>
+      <p class="venture-desc">An AI matching platform that connects brands with short-form creators by fit, not follower count, with content pre-checks and escrow payouts in one place.</p>
+      <a class="venture-link" href="https://matchinggo.com" target="_blank" rel="noopener">matchinggo.com →</a>
+    </div>
+
+    <div class="venture-card">
+      <div class="venture-badge">K-Saju · K-Tarot</div>
+      <div class="venture-title">FortuneAIGo</div>
+      <div class="venture-sub">Cheongdam Sunhee</div>
+      <p class="venture-desc">Korean saju (Four Pillars) and tarot readings: a free daily fortune, plus in-depth saju, love timing, compatibility, and tarot reports.</p>
+      <a class="venture-link" href="https://fortuneaigo.com" target="_blank" rel="noopener">fortuneaigo.com →</a>
+    </div>
+
+    <div class="venture-card">
+      <div class="venture-badge">Personal Color · K-Beauty</div>
+      <div class="venture-title">AUBE EDIT</div>
+      <div class="venture-sub">Seoul-style personal color</div>
+      <p class="venture-desc">Find the K-beauty colors that suit you, the way Seoul does personal color. Two photos and a few short questions give you a free color card.</p>
+      <a class="venture-link" href="https://aubeedit.com" target="_blank" rel="noopener">aubeedit.com →</a>
     </div>
 
   </div>
