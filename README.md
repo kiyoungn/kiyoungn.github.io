@@ -13,4 +13,4 @@ Never commit secrets, private mailboxes, phone numbers, addresses, API keys, or 
 - Enable hooks once: `bash scripts/install-hooks.sh`
 - Manual scan: `bash scripts/check-secrets.sh all`
 
-Allowed public contact on this site: LinkedIn, Naver people profile — not personal Gmail.
+Allowed public links on this site: LinkedIn, Naver people profile, and the service sites (matchinggo.com, fortuneaigo.com, aubeedit.com) — not personal Gmail.

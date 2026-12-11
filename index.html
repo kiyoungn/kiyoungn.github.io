@@ -47,23 +47,16 @@
   .timeline-role { font-size: 12px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; font-weight: 500; }
   .timeline-desc { font-size: 14px; color: var(--gray); line-height: 1.7; }
 
-  .venture-box { background: linear-gradient(135deg, rgba(201,168,76,0.08) 0%, rgba(201,168,76,0.03) 100%); border: 1px solid rgba(201,168,76,0.25); padding: 52px; margin: 0 0 60px; position: relative; overflow: hidden; }
-  .venture-badge { display: inline-block; background: var(--gold); color: var(--navy); font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 5px 14px; margin-bottom: 24px; }
-  .venture-title { font-family: 'Playfair Display', serif; font-size: 32px; font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 20px; }
-  .venture-desc { font-size: 15px; color: rgba(245,240,232,0.75); line-height: 1.8; max-width: 640px; margin-bottom: 36px; }
-  .venture-stats { display: flex; gap: 48px; flex-wrap: wrap; }
-  .venture-link { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: var(--gold-light); text-decoration: none; border-bottom: 1px solid rgba(201,168,76,0.4); }
+  .venture-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+  .venture-card { background: linear-gradient(135deg, rgba(201,168,76,0.08) 0%, rgba(201,168,76,0.02) 100%); border: 1px solid rgba(201,168,76,0.2); padding: 36px 32px; display: flex; flex-direction: column; transition: border-color 0.3s; }
+  .venture-card:hover { border-color: rgba(201,168,76,0.5); }
+  .venture-badge { align-self: flex-start; background: var(--gold); color: var(--navy); font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 4px 12px; margin-bottom: 20px; }
+  .venture-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700; color: var(--white); line-height: 1.25; margin-bottom: 6px; }
+  .venture-sub { font-size: 12px; color: var(--gold-light); letter-spacing: 1px; margin-bottom: 16px; }
+  .venture-desc { font-size: 14px; color: rgba(245,240,232,0.72); line-height: 1.75; margin-bottom: 24px; flex: 1; }
+  .venture-link { align-self: flex-start; font-size: 13px; font-weight: 600; letter-spacing: 1px; color: var(--gold-light); text-decoration: none; border-bottom: 1px solid rgba(201,168,76,0.4); }
   .venture-link:hover { color: var(--gold); }
-  .stat { display: flex; flex-direction: column; gap: 4px; }
-  .stat-num { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 700; color: var(--gold); line-height: 1; }
-  .stat-label { font-size: 11px; color: var(--gray); letter-spacing: 1px; text-transform: uppercase; }
 
-  .canada-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; }
-  .canada-card { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); padding: 36px; transition: border-color 0.3s; }
-  .canada-card:hover { border-color: rgba(201,168,76,0.3); }
-  .canada-card-icon { font-size: 28px; margin-bottom: 16px; }
-  .canada-card h3 { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--white); margin-bottom: 10px; }
-  .canada-card p { font-size: 13px; color: var(--gray); line-height: 1.7; }
 
   .press-list { display: flex; flex-direction: column; }
   .press-item { display: flex; align-items: center; gap: 24px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
@@ -101,8 +94,7 @@
   @media (max-width: 768px) {
     .hero, section { padding: 60px 28px; }
     .timeline-item { grid-template-columns: 80px 1px 1fr; gap: 0 16px; }
-    .canada-grid { grid-template-columns: 1fr; }
-    .venture-box { padding: 32px; }
+    .venture-grid { grid-template-columns: 1fr; }
     .contact-bar { flex-direction: column; gap: 24px; text-align: center; }
     .press-item { flex-wrap: wrap; gap: 8px; }
   }
@@ -144,7 +136,7 @@
       <div class="timeline-content">
         <div class="timeline-company">Othep Networks</div>
         <div class="timeline-role">CEO · Canada, Korea</div>
-        <div class="timeline-desc">캐나다 법인(Othep Networks Inc.) 설립 후 AI 기반 디지털 글로벌 사업 전개. 한국-북미 디지털 비즈니스 브릿지.</div>
+        <div class="timeline-desc">캐나다 법인(Othep Networks Inc.) 설립 후 AI 기반 디지털 글로벌 사업 전개. 매칭고(MatchingGo), 청담선희, 오브 에딧(AUBE EDIT) 운영. 한국-북미 디지털 비즈니스 브릿지.</div>
       </div>
     </div>
 
@@ -196,6 +188,40 @@
         <div class="timeline-role">방송사업본부 · 전략기획 · 콘텐츠 세일즈</div>
         <div class="timeline-desc">삼성영상사업단에서 커리어를 시작. 콘텐츠 구매·판매 및 전략기획 담당. 디지털 미디어와 콘텐츠 비즈니스의 기초를 쌓으며 이후 30년 경력의 토대를 마련.</div>
       </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- Current Ventures -->
+<section>
+  <div class="section-label">Current Ventures · Othep Networks</div>
+  <div class="venture-grid">
+
+    <div class="venture-card">
+      <div class="venture-badge">Brand × Creator</div>
+      <div class="venture-title">MatchingGo</div>
+      <div class="venture-sub">매칭고</div>
+      <p class="venture-desc">팔로워 수가 아니라 케미로 브랜드와 숏폼 크리에이터를 연결하는 AI 매칭 플랫폼. 게시 전 콘텐츠 확인과 에스크로 정산까지 한곳에서.</p>
+      <a class="venture-link" href="https://matchinggo.com" target="_blank" rel="noopener">matchinggo.com →</a>
+    </div>
+
+    <div class="venture-card">
+      <div class="venture-badge">Saju · Tarot</div>
+      <div class="venture-title">청담선희</div>
+      <div class="venture-sub">FortuneAIGo</div>
+      <p class="venture-desc">사주와 타로로 읽는 운세 서비스. 매일 무료로 여는 오늘의 운세와 사주 기본·프리미엄, 연애 타이밍, 궁합, 타로 리포트.</p>
+      <a class="venture-link" href="https://fortuneaigo.com" target="_blank" rel="noopener">fortuneaigo.com →</a>
+    </div>
+
+    <div class="venture-card">
+      <div class="venture-badge">Personal Color · K-Beauty</div>
+      <div class="venture-title">AUBE EDIT</div>
+      <div class="venture-sub">오브 에딧</div>
+      <p class="venture-desc">서울식 퍼스널컬러로 나에게 맞는 K-뷰티를 고르는 서비스. 사진 두 장과 짧은 질문으로 내 얼굴에 맞는 색을 무료로 알려준다.</p>
+      <a class="venture-link" href="https://aubeedit.com" target="_blank" rel="noopener">aubeedit.com →</a>
     </div>
 
   </div>
